@@ -1,0 +1,13 @@
+[package]
+name = "fransis"
+edition = "1"
+language = "c11"
+
+[[bin]]
+name = "Fransis"
+path = "src/main.c"  
+
+[lib]
+name = "fransis"
+path = "src/fransis.c"
+

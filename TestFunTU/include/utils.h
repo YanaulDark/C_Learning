@@ -11,6 +11,8 @@ typedef struct {
 } User;
 
 int add_numbers(int a, int b);
+float fahr(int celsius);
+float celsius(int fahr);
 void print_user(const User *user);
 
 #endif

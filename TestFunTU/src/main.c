@@ -20,6 +20,12 @@ int main()
   int a = 59;
   int v = 8754;
   int result = add_numbers(a,v);
-  printf("%d", result);
+  printf("%d\n", result);
+  int may, be;
+  may = 390;
+  be = 34;
+  printf("%6.1f\n", celsius(may));
+  printf("%6.1f\n", fahr(be));
+
   return 0;
 }
